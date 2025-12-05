@@ -5,7 +5,7 @@ I took inspiration from the labs we have already done (specifically the tic tac 
 
 ## Challenges & What I learned 
 
-### ***1. Working with Swing for the First Time**
+### **1. Working with Swing for the First Time**
 Prior to this, I barely had any practice with the Swing package and did not know about its methods. I relied heavily on 
 - The official Oracle Documentation
 - Google searches
